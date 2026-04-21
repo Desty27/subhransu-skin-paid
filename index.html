@@ -1,0 +1,539 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Dr Subhransu's Skin and Cosmetic Clinic</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;800&amp;family=Newsreader:ital,wght@0,400;0,600;1,400&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "on-tertiary-fixed": "#034852",
+                      "surface-variant": "#e3e3db",
+                      "on-secondary": "#fbf8f8",
+                      "surface-container": "#efeee7",
+                      "primary-fixed-dim": "#c3dacf",
+                      "on-error": "#fff7f6",
+                      "primary-dim": "#43574f",
+                      "tertiary-container": "#b7effb",
+                      "on-secondary-container": "#525151",
+                      "on-primary-fixed": "#2f433c",
+                      "on-tertiary-fixed-variant": "#2c656f",
+                      "outline": "#7a7b75",
+                      "on-secondary-fixed": "#3f3f3f",
+                      "error-dim": "#67040d",
+                      "inverse-surface": "#0e0e0c",
+                      "surface-dim": "#dadad2",
+                      "on-primary": "#e7fef3",
+                      "surface": "#fbf9f4",
+                      "tertiary": "#2e6771",
+                      "primary-container": "#d1e8dd",
+                      "inverse-on-surface": "#9e9d99",
+                      "on-secondary-fixed-variant": "#5c5b5b",
+                      "secondary-fixed-dim": "#d6d4d3",
+                      "tertiary-fixed": "#b7effb",
+                      "secondary": "#5f5f5f",
+                      "on-primary-fixed-variant": "#4b6057",
+                      "secondary-dim": "#535353",
+                      "background": "#fbf9f4",
+                      "on-error-container": "#6e0a12",
+                      "on-primary-container": "#42564e",
+                      "tertiary-dim": "#205a65",
+                      "tertiary-fixed-dim": "#a9e0ec",
+                      "error-container": "#fa746f",
+                      "surface-container-lowest": "#ffffff",
+                      "surface-container-highest": "#e3e3db",
+                      "surface-container-high": "#e9e8e1",
+                      "error": "#a83836",
+                      "on-tertiary-container": "#205b65",
+                      "on-background": "#31332e",
+                      "surface-container-low": "#f5f4ed",
+                      "primary-fixed": "#d1e8dd",
+                      "surface-bright": "#fbf9f4",
+                      "surface-tint": "#4f645b",
+                      "on-tertiary": "#edfbff",
+                      "on-surface-variant": "#5e6059",
+                      "outline-variant": "#b2b2ab",
+                      "inverse-primary": "#e7fff3",
+                      "secondary-container": "#e4e2e1",
+                      "primary": "#4f645b",
+                      "secondary-fixed": "#e4e2e1",
+                      "on-surface": "#31332e"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.125rem",
+                      "lg": "0.25rem",
+                      "xl": "0.5rem",
+                      "full": "0.75rem"
+              },
+              "spacing": {},
+              "fontFamily": {
+                      "headline": [
+                              "Manrope", "sans-serif"
+                      ],
+                      "body": [
+                              "Newsreader", "serif"
+                      ],
+                      "label": [
+                              "Manrope", "sans-serif"
+                      ]
+              }
+            },
+          },
+        }
+      </script>
+<style>
+        .glass-panel {
+            background-color: rgba(255, 255, 255, 0.7);
+            backdrop-filter: blur(24px);
+            -webkit-backdrop-filter: blur(24px);
+        }
+        .gradient-mask-right {
+            mask-image: linear-gradient(to right, black 80%, transparent 100%);
+            -webkit-mask-image: linear-gradient(to right, black 80%, transparent 100%);
+        }
+        .skin-shadow {
+            box-shadow: 0 20px 40px -10px rgba(49, 51, 46, 0.06);
+        }
+        .silk-gradient {
+            background: linear-gradient(135deg, #4f645b, #43574f);
+        }
+        
+        .carousel-track {
+            display: flex;
+            animation: scroll 30s linear infinite;
+        }
+        .carousel-track:hover {
+            animation-play-state: paused;
+        }
+        @keyframes scroll {
+            0% { transform: translateX(0); }
+            100% { transform: translateX(calc(-250px * 6 - 1.5rem * 6)); }
+        }
+      </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+</head>
+<body class="bg-background text-on-surface font-body antialiased min-h-screen selection:bg-primary-container selection:text-on-primary-container">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-50 glass-panel">
+<div class="flex justify-between items-center px-8 py-5 max-w-screen-2xl mx-auto">
+<div class="flex items-center gap-3">
+<img src="logo.png" alt="Dr. Subhransu’s Clinic Logo" class="h-10 md:h-12 w-auto object-contain shrink-0" onerror="this.outerHTML='<span class=\'material-symbols-outlined text-primary\' data-icon=\'spa\' data-weight=\'fill\' style=\'font-variation-settings: \\\'FILL\\\' 1;\'>spa</span>'" />
+<span class="text-lg font-headline font-extrabold tracking-tight text-on-surface">Dr Subhransu's Skin and Cosmetic Clinic</span>
+</div>
+<div class="hidden md:flex gap-8 items-center font-headline font-semibold text-sm">
+<a class="text-on-surface/70 hover:bg-primary/5 transition-colors px-3 py-2 rounded-md" href="services.html">Services</a>
+<a class="text-on-surface/70 hover:bg-primary/5 transition-colors px-3 py-2 rounded-md" href="#gallery">Gallery</a>
+<a class="text-on-surface/70 hover:bg-primary/5 transition-colors px-3 py-2 rounded-md" href="#about">About Dr. Subhransu</a>
+<a href="https://docs.google.com/forms/d/e/1FAIpQLSfJlQjasMeW3zJdx2py3hq2NvQ6dDUHO06VQBERPdrglw7L8g/viewform?usp=publish-editor" target="_blank" rel="noopener noreferrer" class="silk-gradient text-on-primary px-6 py-2.5 rounded-md font-headline font-semibold text-sm hover:opacity-90 transition-opacity inline-block text-center">Book Now</a>
+</div>
+</div>
+</header>
+<main class="pt-24 md:pt-32">
+<!-- Hero Section -->
+<section class="px-6 md:px-12 max-w-screen-xl mx-auto py-12 md:py-24 grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+<div class="order-2 md:order-1 flex flex-col gap-6">
+<div class="inline-flex items-center gap-2 bg-surface-container-low px-4 py-2 rounded-full w-fit self-start">
+<span class="material-symbols-outlined text-sm text-primary" data-icon="star" data-weight="fill" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="font-label text-xs uppercase tracking-widest text-on-surface-variant">4.7 Google Rating</span>
+</div>
+<h1 class="font-headline text-5xl md:text-6xl font-extrabold tracking-tight leading-[1.1] text-on-surface">
+                    Expert Dermatological Care for Your Radiant Skin
+                </h1>
+<p class="font-body text-lg text-on-surface-variant max-w-md leading-relaxed">
+                    Led by Dr. Subhransu Sekhar Jena, MBBS, MD. Over 11 years of clinical excellence in Cuttack. Experience a sanctuary of aesthetic healing.
+                </p>
+<div class="flex flex-col sm:flex-row gap-4 mt-4">
+<a href="https://docs.google.com/forms/d/e/1FAIpQLSfJlQjasMeW3zJdx2py3hq2NvQ6dDUHO06VQBERPdrglw7L8g/viewform?usp=publish-editor" target="_blank" rel="noopener noreferrer" class="silk-gradient text-on-primary px-8 py-4 rounded-md font-headline font-semibold text-base shadow-sm hover:opacity-90 transition-opacity flex items-center justify-center gap-2">
+                        Book Appointment
+                        <span class="material-symbols-outlined text-sm" data-icon="arrow_forward">arrow_forward</span>
+</a>
+<a href="https://wa.me/917008613242" target="_blank" rel="noopener noreferrer" class="bg-primary-container text-on-primary-container px-8 py-4 rounded-md font-headline font-semibold text-base hover:bg-primary-fixed transition-colors flex items-center justify-center gap-2">
+<span class="material-symbols-outlined text-sm" data-icon="chat">chat</span>
+                        WhatsApp +91 70086 13242
+                    </a>
+</div>
+</div>
+<div class="order-1 md:order-2 relative">
+<div class="absolute -inset-4 bg-surface-container-low rounded-xl -z-10 transform rotate-3"></div>
+<img alt="Clinical Dermatology Setup" class="w-full h-[500px] object-cover rounded-xl shadow-sm" data-alt="Modern clinical dermatology room with warm soft lighting, state of the art equipment, clean white aesthetic with subtle sage green accents, high end sanctuary feel" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCelt4QvBK3EVJzGM_Z8fA2gn7Cyf405bY0A8RPL72sR_0OT699TmqQ57LRsrsCe6fcfK3oehL9u-tnp3Cy8U4K74ym3KLxx9dTzQIUZ9ka9HhCCoE0B8N9kCym2VS5j0fFwBnw7reLMNl-QHXBOkptKmsLH7-Td8mN8aPagT_p_e4QQZ7gmT-LjktEOsS2_UGv2np3QYWVxC7siDPR543AaSES6_9_VjBjTr0ymM1Sei3QfLmbR8NeExLfh4PJI5cPhLL-FqVQuxU"/>
+</div>
+</section>
+<!-- Trust Section -->
+<section class="bg-surface-container-low py-20 px-6 mt-12 md:mt-24">
+<div class="max-w-screen-md mx-auto text-center flex flex-col items-center gap-8">
+<span class="material-symbols-outlined text-primary text-4xl opacity-50" data-icon="format_quote">format_quote</span>
+<p class="font-body text-2xl md:text-3xl italic text-on-surface leading-relaxed">
+                    "Excellent diagnosis and knowledgeable approach. The best skin care in Cuttack. Dr. Subhransu truly understands the nuances of aesthetic dermatology."
+                </p>
+<div class="flex items-center gap-4 mt-4">
+<div class="flex">
+<span class="material-symbols-outlined text-primary" data-icon="star" data-weight="fill" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-primary" data-icon="star" data-weight="fill" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-primary" data-icon="star" data-weight="fill" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-primary" data-icon="star" data-weight="fill" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-primary" data-icon="star_half" data-weight="fill" style="font-variation-settings: 'FILL' 1;">star_half</span>
+</div>
+<span class="font-label text-sm uppercase tracking-widest text-on-surface-variant">Verified Patient</span>
+</div>
+</div>
+</section>
+
+<!-- Google Reviews Widget Placeholder -->
+<section class="py-16 md:py-24 px-6 max-w-screen-xl mx-auto" id="reviews">
+    <div class="text-center mb-10">
+        <span class="font-label text-sm uppercase tracking-widest text-primary font-bold">Patient Experiences</span>
+        <h2 class="font-headline text-4xl md:text-5xl font-extrabold tracking-tight text-on-surface mt-4">Real Google Reviews</h2>
+        <p class="font-body text-lg text-on-surface-variant mt-4">See what our patients say about our treatments and care.</p>
+    </div>
+    
+    <div class="w-full flex justify-center">
+        <script defer async src='https://cdn.trustindex.io/loader.js?4d1773f69d469619ad76a4c906b'></script>
+    </div>
+</section>
+
+<!-- Services Section -->
+<section class="py-24 md:py-32 px-6" id="services">
+<div class="max-w-screen-xl mx-auto">
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-8 mb-16">
+<div>
+<h2 class="font-headline text-4xl md:text-5xl font-extrabold tracking-tight text-on-surface mb-4">Clinical Treatments</h2>
+<p class="font-body text-lg text-on-surface-variant max-w-2xl">Advanced dermatological procedures tailored for your unique skin profile, performed in a serene, sterile environment.</p>
+</div>
+<a href="services.html" class="text-primary font-headline font-semibold flex items-center gap-2 hover:underline underline-offset-4 decoration-1">
+                        View all services
+                        <span class="material-symbols-outlined text-sm" data-icon="arrow_forward">arrow_forward</span>
+</a>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6">
+<!-- Chemical Peeling -->
+<div class="group relative h-64 rounded-xl overflow-hidden shadow-sm hover:shadow-md transition-shadow">
+<img alt="Chemical Peeling" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAYY_qS_pOK6m4cRNtHO_F2nXnLS78yutiStmZ2gs0Fuk7M7ZMEJmoCBy7mvNEDpCjEtLtdv9Cx0uvnWK5LP8AMoKcA0TwnZBaFWJIMNBNZYSIRXV80Ap_X-Sma5ZvTXzaNVl1V2KM75ogrA829SoDJ7m7-1aep8p7bOZCPWL7u09XOd7vbtrVMCsl9n_tb837nm8zmWuRkJXaHIJTWHhiUFa1XziDIODLne86CKnl60OgB0RcqrrkZu3nzuRRan2ak3owYfQd_nzw"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/40 to-transparent"></div>
+<div class="absolute bottom-4 left-4 right-4 text-white">
+<h3 class="font-headline text-lg font-bold mb-1">Chemical Peeling</h3>
+<p class="font-body text-sm text-white/80 line-clamp-2">Exfoliate and rejuvenate your skin texture for a brighter complexion.</p>
+</div>
+</div>
+<!-- Laser Tattoo Removal -->
+<div class="group relative h-64 rounded-xl overflow-hidden shadow-sm hover:shadow-md transition-shadow">
+<img alt="Laser Tattoo Removal" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBWro4fcO9S61flpjjGcUdrbNo8B9a5NZLTBgEuQhMdvjkOhSlbZwDTiJNWGkTFmroWWGzmd-FjI36BIyQtp1RDoYFdn4YvYaAiqqBw2eN-EAJPaRBTgXkh6uYJb6j-PLqdoVG4gTdlYJzSlMUNTTCi2z79zytUmup3PqjVNFqR29Tj_8su_mLkAjPm2DyuFNR21jyZdZ5o_PceoralLf4JCsDjzV_1VvFr5t3uF19FxLotlnh_1kiIvuHREubYRNcImxen8Lyh0Dg"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/40 to-transparent"></div>
+<div class="absolute bottom-4 left-4 right-4 text-white">
+<h3 class="font-headline text-lg font-bold mb-1">Laser Tattoo Removal</h3>
+<p class="font-body text-sm text-white/80 line-clamp-2">Safe and effective laser technology to fade unwanted tattoos.</p>
+</div>
+</div>
+<!-- Hair Rejuvenation -->
+<div class="group relative h-64 rounded-xl overflow-hidden shadow-sm hover:shadow-md transition-shadow">
+<img alt="Hair Rejuvenation" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBrSliqR3rMVd9fbn4sCmdWLV6P6jhUBHRov33JY3tefwHxkoJmeFYiYKWQaEJmZ8kL-3AHvALesyLGkcImk0nI60TLn1GAq32m0Wbrq40neDPfCPAYv7ettw-tgIz8IZ5yGVdWZCo2zrjDfql3FrVduq7kyjnO2MtEdiLXbU6yEWkWzO9pgsQqueqrJfDYsGjwuF6Lx7u8DqCTrvb6-4GE_457pP5w4IsksKIKuYV4rBoclloqG7uIJEqgg03L6TqSysULIYq_Zzg"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/40 to-transparent"></div>
+<div class="absolute bottom-4 left-4 right-4 text-white">
+<h3 class="font-headline text-lg font-bold mb-1">Hair Rejuvenation</h3>
+<p class="font-body text-sm text-white/80 line-clamp-2">Stimulate natural hair growth and density with advanced therapies.</p>
+</div>
+</div>
+<!-- PRP/GFC -->
+<div class="group relative h-64 rounded-xl overflow-hidden shadow-sm hover:shadow-md transition-shadow">
+<img alt="PRP/GFC" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDiOEqf0FHOlI4YlM5mYRnKu_UBmHeLOu9joZmWTRYUejU08e449c6mhTTje2vOEoOGXDq9e6LoeaQ96l6xYPTsKwU8_UwOJodle-k1ObkTNFiQjIGMTjNMcLHJuiM-WZrgge_4MnUCZN_RCOcgsPvcGyFrXnI0u9IBZsxNeH6M8uQznUjO7xEdsEg14MJM300MGerxq8fqNMDcjIsklKyUYNX9ivrGuSBoItTykseLBAFhJkq375vHUbUEJCB1tdgSEEAFUpy5V-4"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/40 to-transparent"></div>
+<div class="absolute bottom-4 left-4 right-4 text-white">
+<h3 class="font-headline text-lg font-bold mb-1">PRP/GFC</h3>
+<p class="font-body text-sm text-white/80 line-clamp-2">Utilize your body's natural growth factors for tissue repair.</p>
+</div>
+</div>
+<!-- Hydrafacial -->
+<div class="group relative h-64 rounded-xl overflow-hidden shadow-sm hover:shadow-md transition-shadow">
+<img alt="Hydrafacial" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAcPM_qiSd7Uzz_FjPPpYZxCKDNOFV8C-n0UmkDTM3V2uUsCL3qUM1KhegfgFWd_8-4UuX3amftfRLcacesB3FNQ9yStIOJYL5Eh4bsDa9QcDPNSPXwCneRfrZeEqnfL55xVxipkUOHkGWEpCOOHV1WJTuVm3fQfV8b51P3kzDfL9FEmFcVBPHBVJtOr4xfudH9PkAC783VrMan8gWKRrRyw282K1uatVr7hwIqIAZRACnsamCygADd-pH7MZklRbHgYnDoOQZLroA"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/40 to-transparent"></div>
+<div class="absolute bottom-4 left-4 right-4 text-white">
+<span class="font-label text-xs uppercase tracking-widest mb-1 block">Signature</span>
+<h3 class="font-headline text-lg font-bold mb-1">Hydrafacial</h3>
+<p class="font-body text-sm text-white/80 line-clamp-2">Deep cleanse, extract, and hydrate for an instant glow.</p>
+</div>
+</div>
+<!-- Acne Scar Treatment -->
+<div class="group relative h-64 rounded-xl overflow-hidden shadow-sm hover:shadow-md transition-shadow">
+<img alt="Acne Scar Treatment" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDiJF2DZ31kqTRYrTDb8aFgiU15Du5E7cLIySDSXYEPL19kI1F_E0Hk3ySoh_HBjRbhzZY-BlIUgNyTFMjm9ASZNh0U64LgHkn6bTH08Cv9o0KWWorQ3IuoXaiAKuyNVn2nT58Qf5N9VXqso9TkdLHvwg_G7KAQlwBgdIXde5CPJ8oNaIqwWgBDHUaDjrHlmXnVAPeUXbtGGtGoogP4I-6UGQ8xND_2H0i3migxwQ1618_A7DwVe4m_E_UFtvl6e41E9tr0g7ex6Ds"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/40 to-transparent"></div>
+<div class="absolute bottom-4 left-4 right-4 text-white">
+<h3 class="font-headline text-lg font-bold mb-1">Acne Scar Treatment</h3>
+<p class="font-body text-sm text-white/80 line-clamp-2">Targeted therapies to smooth texture and reduce scarring.</p>
+</div>
+</div>
+<!-- Botox & Fillers -->
+<div class="group relative h-64 rounded-xl overflow-hidden shadow-sm hover:shadow-md transition-shadow">
+<img alt="Botox &amp; Fillers" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAvYnYF1bGpZqWn2D3ZwHpFVSLoXgRmQthkODkKwcfTLdqt0ks7eQXzvVbW1VhepDxh_39X-gZ6Llgzk7tjmimkMLqiIhYkYnIZ1ywsfbDCZXfq8LJnaoEwk5I_6UawOTiNix2Hc7QbOa_s8MlScXaF_KOz9Kpyy7o6oJbz_PU8sunAyIqnvku15IWI-GANvYOcNuHbtvUHuL-H1TSB62eGuIsja7lrPt6cLjfHcdJ4iHOQgt3cxl7xXYc2iWhuOQf0HFA1tnNX8bY"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/40 to-transparent"></div>
+<div class="absolute bottom-4 left-4 right-4 text-white">
+<h3 class="font-headline text-lg font-bold mb-1">Botox &amp; Fillers</h3>
+<p class="font-body text-sm text-white/80 line-clamp-2">Subtle enhancements to restore volume and smooth fine lines.</p>
+</div>
+</div>
+<!-- Facelift by Threads -->
+<div class="group relative h-64 rounded-xl overflow-hidden shadow-sm hover:shadow-md transition-shadow">
+<img alt="Facelift by Threads" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCH9emY-v3TuIec8rCsYU9ideS425oU9DeIk3ogh8_oeD1ZUp6zdXF6DbajwPNUGmDdUBNggZM67fygZhAKVUUUQr__l25hN_gY1XDylzPrvy1y46Hs9CaBaYpnWkVyCl-gz2ijHkK3AQpw9clf7OFibj-hfb9aPKXU7l16vwN3ZoC4OtnM1jKo1x20LhrypGiHaMAbuHafOb-OKopXZloHcsxQ4Cg67uk6J8AnvafRNBdI-s4OEnUHDkGJTkNYPwvGODI5-15oTvE"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/40 to-transparent"></div>
+<div class="absolute bottom-4 left-4 right-4 text-white">
+<h3 class="font-headline text-lg font-bold mb-1">Facelift by Threads</h3>
+<p class="font-body text-sm text-white/80 line-clamp-2">Non-surgical lifting and firming for a youthful contour.</p>
+</div>
+</div>
+<!-- Carbon Laser Facial -->
+<div class="group relative h-64 rounded-xl overflow-hidden shadow-sm hover:shadow-md transition-shadow">
+<img alt="Carbon Laser Facial" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBoACPCo1_DbmNqXUtjFeJg7JvQ4YZveezMHPbpOISzHQWYHvK5NzfXn7HGNSmzgIgzlGTTuVvYc5U-zYf5MvT45vixBZX9y3odThvjyvMqbOL7gSCgbZOOlbJu7bZlMVT9rh4cI852cI021qAwaHjQQi2JnL0m2DR-_6ezXq5-G3RnGvD5a_yC9SjHVwADRQWMCQXYZOTINOt4mTsYlp0Z7-us8bb-ontIhFdGf_i2J9dbNrBDlZ5lqaaRp98MsmRNJot9oOfanmE"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/40 to-transparent"></div>
+<div class="absolute bottom-4 left-4 right-4 text-white">
+<h3 class="font-headline text-lg font-bold mb-1">Carbon Laser Facial</h3>
+<p class="font-body text-sm text-white/80 line-clamp-2">Purify pores and boost collagen with laser precision.</p>
+</div>
+</div>
+<!-- Korean Glass Skin -->
+<div class="group relative h-64 rounded-xl overflow-hidden shadow-sm hover:shadow-md transition-shadow">
+<img alt="Korean Glass Skin" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA02_uV4dWNCE5VjW4nKX2TKDIdZCqh6u3PPNNwVQIa6FRsZIUh57xpyzOYxtWWIMC4sDL8sn4Sr71VEDeAmfnm_3TO4lKcq3EGRm3qR7zTsvP9N2OLd_DrN-S541IKBCANlW6owRnuFY9WnwGTW_dGnBCcKCgGYE3V8QfLdAzC-IJ5GsrvTJKIiNsZSP9XCkdT7z14RSNjnWKI9GRcF_2Bggpk2wSIyZFwsKc5dinJhoJrIrmDaZstIu7GCEFSE_FinJUup3h4t5I"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/40 to-transparent"></div>
+<div class="absolute bottom-4 left-4 right-4 text-white">
+<h3 class="font-headline text-lg font-bold mb-1">Korean Glass Skin</h3>
+<p class="font-body text-sm text-white/80 line-clamp-2">Achieve a luminous, flawlessly smooth, and hydrated complexion.</p>
+</div>
+</div>
+<!-- Glutathione Injection -->
+<div class="group relative h-64 rounded-xl overflow-hidden shadow-sm hover:shadow-md transition-shadow">
+<img alt="Glutathione Injection" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA9HrF24wnuKwidhu2j33eXyx4r5D0MsSyxObZ72P1M8E4V3_UFfe0H63zTkS9WdjQXQAUGOzA_0Evu6JHAAeJOEbPBCU23Vg5AyfyWvmXw_AWFQ3Z1Oo1p_oubAHnZJWtBI2QGy1EVt5YEYxoD2eiQqPRdphCWgM2mLsd_24jmMOMyiMmLOsPRKScfG05uYlgTx2vMTE3t7F546_es8PRw73aZqzQUHcnKaf4_tVENIRXs8uKt8dQIV4209dUNJPRj7PI8wZg2AJI"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/40 to-transparent"></div>
+<div class="absolute bottom-4 left-4 right-4 text-white">
+<h3 class="font-headline text-lg font-bold mb-1">Glutathione Injection</h3>
+<p class="font-body text-sm text-white/80 line-clamp-2">Systemic skin brightening and powerful antioxidant support.</p>
+</div>
+</div>
+<!-- Mole Removal -->
+<div class="group relative h-64 rounded-xl overflow-hidden shadow-sm hover:shadow-md transition-shadow">
+<img alt="Mole Removal" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDClQZmSqMlKJVE_qEoR_AHmVCWI_OqMkajMJxvX7ZX0JaGVN8q1K0IH4-GN21cviQQvP9vW4JeppMyCNxDmvkrRR4vYCCX34Ku_NtLhkDa3bXscbC0sJ71y0--WsVWigdHcMynOrDCHL363FW9JdDDEJdfMX-yBml4HhRv4bTDP09swyIelu2pD0mFknJShVTHx5-xA9QH_5GKOinCLM8iENHvxqQ5hGO-wtqUdQQQdyZGIhjJqV4MtPZUNbvqRRzPNUSzv6_9HSE"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/40 to-transparent"></div>
+<div class="absolute bottom-4 left-4 right-4 text-white">
+<h3 class="font-headline text-lg font-bold mb-1">Mole Removal</h3>
+<p class="font-body text-sm text-white/80 line-clamp-2">Safe and precise removal of unwanted moles or lesions.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Clinic Gallery Section -->
+<section class="py-24 px-6 overflow-hidden bg-surface-container-low" id="gallery">
+<div class="max-w-screen-xl mx-auto mb-12 text-center">
+<span class="font-label text-sm uppercase tracking-widest text-primary font-bold">Our Facility</span>
+<h2 class="font-headline text-4xl md:text-5xl font-extrabold tracking-tight text-on-surface mt-4">Clinic Gallery</h2>
+<p class="font-body text-lg text-on-surface-variant mt-4">A modern, sterile, and welcoming environment designed for your comfort.</p>
+</div>
+<div class="relative w-full overflow-hidden flex items-center">
+<div class="absolute left-0 top-0 bottom-0 w-16 bg-gradient-to-r from-surface-container-low to-transparent z-10"></div>
+<div class="absolute right-0 top-0 bottom-0 w-16 bg-gradient-to-l from-surface-container-low to-transparent z-10"></div>
+<div class="carousel-track gap-6">
+<!-- Image 1 -->
+<div class="w-[250px] shrink-0 rounded-xl overflow-hidden shadow-sm">
+<img alt="Clinic Setup 1" class="w-full h-[200px] object-cover" src="image1.jpeg"/>
+</div>
+<!-- Image 2 -->
+<div class="w-[250px] shrink-0 rounded-xl overflow-hidden shadow-sm">
+<img alt="Clinic Setup 2" class="w-full h-[200px] object-cover" src="image2.jpeg"/>
+</div>
+<!-- Image 3 -->
+<div class="w-[250px] shrink-0 rounded-xl overflow-hidden shadow-sm">
+<img alt="Clinic Setup 3" class="w-full h-[200px] object-cover" src="image3.jpeg"/>
+</div>
+<!-- Image 4 -->
+<div class="w-[250px] shrink-0 rounded-xl overflow-hidden shadow-sm">
+<img alt="Clinic Setup 4" class="w-full h-[200px] object-cover" src="image4.jpeg"/>
+</div>
+<!-- Image 5 -->
+<div class="w-[250px] shrink-0 rounded-xl overflow-hidden shadow-sm">
+<img alt="Clinic Setup 5" class="w-full h-[200px] object-cover" src="image5.jpeg"/>
+</div>
+<!-- Image 6 -->
+<div class="w-[250px] shrink-0 rounded-xl overflow-hidden shadow-sm">
+<img alt="Clinic Setup 6" class="w-full h-[200px] object-cover" src="image6.jpeg"/>
+</div>
+<!-- Duplicate for seamless loop -->
+<div class="w-[250px] shrink-0 rounded-xl overflow-hidden shadow-sm">
+<img alt="Clinic Setup 1" class="w-full h-[200px] object-cover" src="image1.jpeg"/>
+</div>
+<div class="w-[250px] shrink-0 rounded-xl overflow-hidden shadow-sm">
+<img alt="Clinic Setup 2" class="w-full h-[200px] object-cover" src="image2.jpeg"/>
+</div>
+<div class="w-[250px] shrink-0 rounded-xl overflow-hidden shadow-sm">
+<img alt="Clinic Setup 3" class="w-full h-[200px] object-cover" src="image3.jpeg"/>
+</div>
+<div class="w-[250px] shrink-0 rounded-xl overflow-hidden shadow-sm">
+<img alt="Clinic Setup 4" class="w-full h-[200px] object-cover" src="image4.jpeg"/>
+</div>
+<div class="w-[250px] shrink-0 rounded-xl overflow-hidden shadow-sm">
+<img alt="Clinic Setup 5" class="w-full h-[200px] object-cover" src="image5.jpeg"/>
+</div>
+<div class="w-[250px] shrink-0 rounded-xl overflow-hidden shadow-sm">
+<img alt="Clinic Setup 6" class="w-full h-[200px] object-cover" src="image6.jpeg"/>
+</div>
+</div>
+</div>
+</section>
+<!-- About Doctor Section -->
+<section class="py-24 px-6 bg-surface-container" id="about">
+<div class="max-w-screen-xl mx-auto flex flex-col md:flex-row gap-16 items-center">
+<div class="w-full md:w-5/12 relative">
+<div class="aspect-[4/5] rounded-xl overflow-hidden shadow-sm">
+<img alt="Dr. Subhransu" class="w-full h-full object-cover" data-alt="Professional portrait of a male dermatologist in a modern clinical setting, wearing a white coat, warm approachable expression, soft natural lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBq1MC3jT4PM3i7R3N9P8PTRHilmEVLY54uxQrbOEJjQgVEJ-kwknkhJs3XmgoX6fBoz1fEKF2pnQczbYO64Gp0Z_4NpOjYuTHKhgyhwaPyvAmiTD21uW-TbrNV5JahE-tqoMwxFVRCKKRSV-JZeI1MKIQhbhsTgJWanLIkyMjvLzg-c-QDyVgzMgiIyHiUJKxjcS2uLZ6r_eMahthyvcdy5nkBADxvWPzBS5V7BeDjwnK7byuPvvP4oAn-WIHZV_Tp_jqpz_8u2t0"/>
+</div>
+<div class="absolute -bottom-6 -right-6 bg-surface-container-lowest p-6 rounded-lg skin-shadow max-w-xs border border-surface-variant/20 hidden md:block">
+<p class="font-body text-sm text-on-surface italic">"Dedicated to delivering timely, intensive care for lasting aesthetic results."</p>
+</div>
+</div>
+<div class="w-full md:w-7/12 flex flex-col gap-6">
+<span class="font-label text-sm uppercase tracking-widest text-primary font-bold">Meet your Chief consultant dermatologist</span>
+<h2 class="font-headline text-4xl md:text-5xl font-extrabold tracking-tight text-on-surface leading-[1.1]">
+                        Dr. Subhransu Sekhar Jena
+                    </h2>
+<div class="flex flex-wrap gap-3 my-2">
+<span class="bg-surface-container-highest px-3 py-1 rounded text-sm font-headline text-on-surface-variant">MBBS, MD</span>
+<span class="bg-surface-container-highest px-3 py-1 rounded text-sm font-headline text-on-surface-variant">Aesthetic Dermatologist</span>
+<span class="bg-surface-container-highest px-3 py-1 rounded text-sm font-headline text-on-surface-variant">Cosmetologist</span>
+<span class="bg-surface-container-highest px-3 py-1 rounded text-sm font-headline text-on-surface-variant">Dermatosurgeon</span>
+</div>
+<p class="font-body text-lg text-on-surface-variant leading-relaxed">
+                        With over 11 years of clinical excellence, Dr. Subhransu combines rigorous medical expertise with a refined aesthetic eye. He specializes in advanced dermatological procedures, offering a comprehensive approach to skin health that prioritizes natural-looking results and patient comfort.
+                    </p>
+<p class="font-body text-lg text-on-surface-variant leading-relaxed">
+                        Known throughout Cuttack for his timely and intensive care, he ensures every patient receives a personalized treatment plan in a setting that feels less like a hospital and more like a sanctuary.
+                    </p>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-[#f5f4ed] dark:bg-[#252723] w-full py-20 mt-12">
+<div class="grid grid-cols-1 md:grid-cols-3 gap-12 px-12 md:px-24 max-w-7xl mx-auto">
+<!-- Brand & Info -->
+<div class="flex flex-col gap-6">
+<span class="text-md font-headline font-bold text-[#31332e] dark:text-[#fbf9f4]">Dr Subhransu's Skin and Cosmetic Clinic</span>
+<p class="font-body text-lg text-[#4f645b] dark:text-[#8DA399] leading-relaxed">
+                    Consultation Fee: ₹450
+                </p>
+<a href="https://docs.google.com/forms/d/e/1FAIpQLSfJlQjasMeW3zJdx2py3hq2NvQ6dDUHO06VQBERPdrglw7L8g/viewform?usp=publish-editor" target="_blank" rel="noopener noreferrer" class="silk-gradient text-on-primary px-6 py-3 rounded-md font-headline font-semibold text-sm w-fit mt-2 inline-block text-center">Book Consultation</a>
+</div>
+<!-- Location -->
+<div class="flex flex-col gap-4">
+<span class="font-label text-xs uppercase tracking-widest text-[#4f645b] dark:text-[#8DA399] font-bold">Clinic Location</span>
+<div class="flex items-start gap-3 text-[#31332e] dark:text-[#fbf9f4]">
+<span class="material-symbols-outlined mt-1 text-primary" data-icon="location_on">location_on</span>
+<p class="font-body text-base leading-relaxed">
+                        Near SBI, Shelter Square,<br/>
+                        Tulsipur, Cuttack
+                    </p>
+</div>
+<div class="mt-4 w-full h-48 rounded-lg overflow-hidden shadow-sm border border-[#4f645b]/20">
+<iframe 
+    src="https://maps.google.com/maps?q=Dr.+Subhransu's+Skin+and+Cosmetic+Clinic,+Near+SBI,+Shelter+Square,+Tulsipur,+Cuttack&t=&z=15&ie=UTF8&iwloc=&output=embed" 
+    width="100%" 
+    height="100%" 
+    style="border:0;" 
+    allowfullscreen="" 
+    loading="lazy" 
+    referrerpolicy="no-referrer-when-downgrade">
+</iframe>
+</div>
+</div>
+<!-- Hours -->
+<div class="flex flex-col gap-4">
+<span class="font-label text-xs uppercase tracking-widest text-[#4f645b] dark:text-[#8DA399] font-bold">Visiting Hours</span>
+<div class="flex items-start gap-3 text-[#31332e] dark:text-[#fbf9f4]">
+<span class="material-symbols-outlined mt-1 text-primary" data-icon="schedule">schedule</span>
+<ul class="font-body text-base space-y-2">
+<li>Mon-Fri: 7:00 AM - 9:00 AM</li>
+<li>Mon-Fri: 8:00 PM - 9:30 PM</li>
+</ul>
+</div>
+<div class="mt-4 flex items-center gap-3 text-[#31332e] dark:text-[#fbf9f4]">
+<span class="material-symbols-outlined text-primary" data-icon="call">call</span>
+<span class="font-headline font-semibold">+91 70086 13242</span>
+</div>
+</div>
+</div>
+<div class="px-12 md:px-24 max-w-7xl mx-auto mt-16 pt-8 border-t border-surface-variant/20 flex flex-col md:flex-row justify-between items-center gap-4">
+<p class="font-body text-sm text-[#31332e]/70 dark:text-[#fbf9f4]/70">© 2024 Dr Subhransu's Skin and Cosmetic Clinic.</p>
+</div>
+</footer>
+
+<!-- Reload Contact Popup Modal -->
+<div id="contactPopup" class="fixed inset-0 z-[100] flex items-center justify-center bg-black/50 backdrop-blur-sm opacity-0 pointer-events-none transition-opacity duration-300">
+    <div class="bg-surface p-8 md:p-10 rounded-2xl shadow-2xl max-w-md w-full mx-4 transform scale-95 transition-transform duration-300 relative text-center border border-primary/10">
+        <!-- Close Button -->
+        <button id="closePopupBtn" class="absolute top-4 right-4 text-on-surface-variant hover:text-on-surface p-1 rounded-full hover:bg-surface-container-high transition-colors">
+            <span class="material-symbols-outlined" data-icon="close">close</span>
+        </button>
+        
+        <span class="material-symbols-outlined text-primary text-5xl mb-4 opacity-90" data-icon="support_agent">support_agent</span>
+        <h3 class="font-headline text-2xl font-bold text-on-surface mb-2">Need a Consultation?</h3>
+        <p class="font-body text-on-surface-variant mb-8 text-sm">Reach out immediately via WhatsApp or book a consultation slot through our form.</p>
+        
+        <div class="flex flex-col gap-4">
+            <a href="https://wa.me/917008613242" target="_blank" rel="noopener noreferrer" class="bg-[#25D366] text-white px-6 py-3.5 rounded-md font-headline font-bold text-base hover:bg-[#20bd5a] transition-colors flex items-center justify-center gap-2 w-full shadow-sm">
+                <span class="material-symbols-outlined text-sm" data-icon="chat">chat</span>
+                WhatsApp (+91 70086 13242)
+            </a>
+            <a href="https://docs.google.com/forms/d/e/1FAIpQLSfJlQjasMeW3zJdx2py3hq2NvQ6dDUHO06VQBERPdrglw7L8g/viewform?usp=publish-editor" target="_blank" rel="noopener noreferrer" class="silk-gradient text-on-primary px-6 py-3.5 rounded-md font-headline font-bold text-base hover:opacity-90 transition-opacity flex items-center justify-center gap-2 w-full shadow-sm">
+                <span class="material-symbols-outlined text-sm" data-icon="edit_calendar">edit_calendar</span>
+                Book Appointment Form
+            </a>
+        </div>
+    </div>
+</div>
+
+<script>
+    document.addEventListener("DOMContentLoaded", () => {
+        const popup = document.getElementById('contactPopup');
+        const popupContent = popup.querySelector('div');
+        const closeBtn = document.getElementById('closePopupBtn');
+        
+        // Show popup automatically 1.5 seconds after load
+        setTimeout(() => {
+            if (!sessionStorage.getItem('contactPopupShown')) {
+                popup.classList.remove('opacity-0', 'pointer-events-none');
+                popupContent.classList.remove('scale-95');
+                popupContent.classList.add('scale-100');
+                // Uncomment the line below to only show once per browser session
+                // sessionStorage.setItem('contactPopupShown', 'true');
+            }
+        }, 1500);
+
+        // Close on button click
+        closeBtn.addEventListener('click', () => {
+            popup.classList.add('opacity-0', 'pointer-events-none');
+            popupContent.classList.remove('scale-100');
+            popupContent.classList.add('scale-95');
+        });
+
+        // Close on clicking outside the modal content
+        popup.addEventListener('click', (e) => {
+            if (e.target === popup) {
+                closeBtn.click();
+            }
+        });
+    });
+</script>
+<!-- Floating WhatsApp Button -->
+<a href="https://wa.me/917008613242" target="_blank" rel="noopener noreferrer" class="fixed bottom-6 right-6 z-[90] bg-[#25D366] text-white p-4 rounded-full shadow-lg hover:shadow-2xl hover:scale-110 transition-all duration-300 flex items-center justify-center group">
+    <span class="material-symbols-outlined text-3xl" data-icon="forum">forum</span>
+    <!-- Tooltip -->
+    <span class="absolute right-full mr-4 bg-surface-container-highest text-on-surface text-sm font-headline font-semibold px-3 py-1.5 rounded-lg opacity-0 pointer-events-none group-hover:opacity-100 transition-opacity duration-300 whitespace-nowrap shadow-sm">
+        Chat with us
+    </span>
+</a>
+</body></html>
